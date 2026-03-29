@@ -108,7 +108,7 @@ interface SiteSettings {
 }
 
 const DEFAULT_SETTINGS: SiteSettings = {
-  heroImage: 'https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=80&w=1920',
+  heroImage: 'https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=75&w=1200',
   logoText: 'ال',
   logoSubtext: 'سروجي',
   facebookUrl: 'https://facebook.com',
@@ -163,8 +163,8 @@ const PRODUCTS: Product[] = [
     name: 'مقاعد جلد طبيعي',
     description: 'جلد أصلي فاخر، معالجة احترافية ضد التآكل والحرارة، متوفر بألوان كلاسيكية وعصرية.',
     price: '800 ج',
-    image: 'https://images.unsplash.com/photo-1598558991659-56604f38e9ef?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1598558991659-56604f38e9ef?auto=format&fit=crop&q=80&w=800', 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1598558991659-56604f38e9ef?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1598558991659-56604f38e9ef?auto=format&fit=crop&q=75&w=600', 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000', '#C0392B', '#8B4513', '#D2B48C']
   },
   {
@@ -174,8 +174,8 @@ const PRODUCTS: Product[] = [
     name: 'مقاعد رياضية (سبورت)',
     description: 'تصميم عصري بخيوط بارزة وتدعيم جانبي لتوفير أقصى درجات الراحة والثبات أثناء القيادة.',
     price: '1200 ج',
-    image: 'https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=80&w=800', 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=75&w=600', 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000', '#C0392B', '#2E86C1']
   },
   {
@@ -185,8 +185,8 @@ const PRODUCTS: Product[] = [
     name: 'مقاعد مخملية فاخرة',
     description: 'مخمل ناعم وحشو ممتاز لأقصى راحة، مثالي للسيارات العائلية والرحلات الطويلة.',
     price: '950 ج',
-    image: 'https://images.unsplash.com/photo-1617814076367-b757c7a72538?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1617814076367-b757c7a72538?auto=format&fit=crop&q=80&w=800', 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1617814076367-b757c7a72538?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1617814076367-b757c7a72538?auto=format&fit=crop&q=75&w=600', 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=75&w=600'],
     colors: ['#566573', '#1B2631', '#7B241C']
   },
   {
@@ -196,8 +196,8 @@ const PRODUCTS: Product[] = [
     name: 'سجاد أرضية مخصص',
     description: 'مقطوع بالقياس الدقيق لكل نوع سيارة، مقاوم للماء وسهل التنظيف، يحمي أرضية سيارتك.',
     price: '400 ج',
-    image: 'https://images.unsplash.com/photo-1603584173870-7f3ca990466d?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1603584173870-7f3ca990466d?auto=format&fit=crop&q=80&w=800', 'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1603584173870-7f3ca990466d?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1603584173870-7f3ca990466d?auto=format&fit=crop&q=75&w=600', 'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000', '#566573', '#D2B48C']
   },
   {
@@ -207,8 +207,8 @@ const PRODUCTS: Product[] = [
     name: 'تغطية عجلة القيادة',
     description: 'خياطة يدوية احترافية لعجلة القيادة بجلد طبيعي أو ألكانتارا لملمس فخم وتحكم أفضل.',
     price: '300 ج',
-    image: 'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=800', 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=75&w=600', 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000', '#C0392B', '#8B4513']
   },
   {
@@ -217,8 +217,8 @@ const PRODUCTS: Product[] = [
     name: 'فرش أبواب جلد',
     description: 'تجديد كامل لأبواب السيارة بجلد فاخر وتطريز متناسق مع مقاعد السيارة.',
     price: '500 ج',
-    image: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000', '#C0392B', '#D2B48C']
   },
   {
@@ -227,8 +227,8 @@ const PRODUCTS: Product[] = [
     name: 'منظم مقاعد خلفي',
     description: 'منظم عملي للمقاعد الخلفية لحفظ الأغراض والتابلت، مثالي للعائلات.',
     price: '150 ج',
-    image: 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000', '#566573']
   },
   {
@@ -237,8 +237,8 @@ const PRODUCTS: Product[] = [
     name: 'إضاءة داخلية LED',
     description: 'إضاءة محيطية ذكية للسيارة بألوان متعددة وتحكم عن طريق الموبايل.',
     price: '250 ج',
-    image: 'https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000']
   },
   {
@@ -247,8 +247,8 @@ const PRODUCTS: Product[] = [
     name: 'فرش سقف شامواه',
     description: 'تغطية سقف السيارة بخامة الشامواه الناعمة لإعطاء مظهر رياضي وفخم للمقصورة.',
     price: '700 ج',
-    image: 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000', '#566573']
   },
   {
@@ -257,8 +257,8 @@ const PRODUCTS: Product[] = [
     name: 'شاحن لاسلكي سريع',
     description: 'شاحن لاسلكي ذكي يثبت في فتحة التهوية أو التابلوه، يدعم الشحن السريع لجميع الموبايلات.',
     price: '450 ج',
-    image: 'https://images.unsplash.com/photo-1586810165616-94c631fc2f79?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1586810165616-94c631fc2f79?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1586810165616-94c631fc2f79?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1586810165616-94c631fc2f79?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000']
   },
   {
@@ -267,8 +267,8 @@ const PRODUCTS: Product[] = [
     name: 'تجديد تابلوه السيارة',
     description: 'ترميم وتغطية التابلوه بجلد طبيعي أو صناعي عالي الجودة مع خياطة تجميلية.',
     price: '1500 ج',
-    image: 'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000', '#8B4513']
   },
   {
@@ -277,8 +277,8 @@ const PRODUCTS: Product[] = [
     name: 'كاميرا داش كام 4K',
     description: 'كاميرا مراقبة أمامية وخلفية بدقة 4K لتسجيل رحلاتك وحماية سيارتك أثناء التوقف.',
     price: '2200 ج',
-    image: 'https://images.unsplash.com/photo-1551522435-a13afa10f103?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1551522435-a13afa10f103?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1551522435-a13afa10f103?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1551522435-a13afa10f103?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000']
   },
   {
@@ -287,8 +287,8 @@ const PRODUCTS: Product[] = [
     name: 'فرش مقاعد قماش فاخر',
     description: 'قماش عالي الجودة مقاوم للبقع والروائح، متوفر بنقشات متنوعة تناسب جميع الأذواق.',
     price: '600 ج',
-    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=75&w=600'],
     colors: ['#566573', '#2E4053']
   },
   {
@@ -297,8 +297,8 @@ const PRODUCTS: Product[] = [
     name: 'تجديد مسند اليد',
     description: 'تغطية مسند اليد بجلد طبيعي مع حشوة مريحة لتجربة قيادة أفضل.',
     price: '200 ج',
-    image: 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=75&w=600'],
     colors: ['#000000', '#8B4513']
   },
   {
@@ -307,8 +307,8 @@ const PRODUCTS: Product[] = [
     name: 'معطر جو فاخر',
     description: 'معطر جو بتصميم أنيق وروائح فرنسية تدوم طويلاً داخل السيارة.',
     price: '80 ج',
-    image: 'https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&q=80&w=800',
-    images: ['https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&q=80&w=800'],
+    image: 'https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&q=75&w=600',
+    images: ['https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&q=75&w=600'],
     colors: ['#D4AC0D', '#7D3C98']
   },
   {
@@ -458,11 +458,11 @@ function AppContent() {
   const [showCartFeedback, setShowCartFeedback] = useState(false);
   const [toast, setToast] = useState<{ message: string, type: 'success' | 'error' | 'info' } | null>(null);
   
-  const [products, setProducts] = useState<Product[]>([]);
+  const [products, setProducts] = useState<Product[]>(PRODUCTS);
   const [settings, setSettings] = useState<SiteSettings>(DEFAULT_SETTINGS);
   const [user, setUser] = useState<User | null>(null);
   const [isAdmin, setIsAdmin] = useState(false);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
 
   const cartCount = cartItems.length;
 
@@ -484,12 +484,13 @@ function AppContent() {
   useEffect(() => {
     const q = query(collection(db, 'products'), orderBy('createdAt', 'desc'));
     const unsubscribe = onSnapshot(q, (snapshot) => {
-      const prods = snapshot.docs.map(doc => ({
-        id: doc.id,
-        ...doc.data()
-      })) as Product[];
-      
-      setProducts(prods);
+      if (!snapshot.empty) {
+        const prods = snapshot.docs.map(doc => ({
+          id: doc.id,
+          ...doc.data()
+        })) as Product[];
+        setProducts(prods);
+      }
       setLoading(false);
       
       // If products are empty and user is admin, seed them automatically
@@ -498,6 +499,7 @@ function AppContent() {
       }
     }, (error) => {
       console.error("Firestore error:", error);
+      setLoading(false);
     });
     return () => unsubscribe();
   }, [isAdmin]);
@@ -526,8 +528,8 @@ function AppContent() {
         name: 'مقاعد جلد طبيعي',
         description: 'جلد أصلي فاخر، معالجة احترافية ضد التآكل والحرارة، متوفر بألوان كلاسيكية وعصرية.',
         price: '800 ج',
-        image: 'https://images.unsplash.com/photo-1598558991659-56604f38e9ef?auto=format&fit=crop&q=80&w=800',
-        images: ['https://images.unsplash.com/photo-1598558991659-56604f38e9ef?auto=format&fit=crop&q=80&w=800', 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=80&w=800'],
+        image: 'https://images.unsplash.com/photo-1598558991659-56604f38e9ef?auto=format&fit=crop&q=75&w=600',
+        images: ['https://images.unsplash.com/photo-1598558991659-56604f38e9ef?auto=format&fit=crop&q=75&w=600', 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&q=75&w=600'],
         colors: ['#000000', '#C0392B', '#8B4513', '#D2B48C'],
         createdAt: Timestamp.now()
       },
@@ -538,8 +540,8 @@ function AppContent() {
         name: 'مقاعد رياضية (سبورت)',
         description: 'تصميم عصري بخيوط بارزة وتدعيم جانبي لتوفير أقصى درجات الراحة والثبات أثناء القيادة.',
         price: '1200 ج',
-        image: 'https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=80&w=800',
-        images: ['https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=80&w=800', 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=800'],
+        image: 'https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=75&w=600',
+        images: ['https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=75&w=600', 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=75&w=600'],
         colors: ['#000000', '#C0392B', '#2E86C1'],
         createdAt: Timestamp.now()
       },
@@ -550,8 +552,8 @@ function AppContent() {
         name: 'مقاعد مخملية فاخرة',
         description: 'مخمل ناعم وحشو ممتاز لأقصى راحة، مثالي للسيارات العائلية والرحلات الطويلة.',
         price: '950 ج',
-        image: 'https://images.unsplash.com/photo-1617814076367-b757c7a72538?auto=format&fit=crop&q=80&w=800',
-        images: ['https://images.unsplash.com/photo-1617814076367-b757c7a72538?auto=format&fit=crop&q=80&w=800', 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=800'],
+        image: 'https://images.unsplash.com/photo-1617814076367-b757c7a72538?auto=format&fit=crop&q=75&w=600',
+        images: ['https://images.unsplash.com/photo-1617814076367-b757c7a72538?auto=format&fit=crop&q=75&w=600', 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=75&w=600'],
         colors: ['#566573', '#1B2631', '#7B241C'],
         createdAt: Timestamp.now()
       },
@@ -562,8 +564,8 @@ function AppContent() {
         name: 'سجاد أرضية مخصص',
         description: 'مقطوع بالقياس الدقيق لكل نوع سيارة، مقاوم للماء وسهل التنظيف، يحمي أرضية سيارتك.',
         price: '400 ج',
-        image: 'https://images.unsplash.com/photo-1603584173870-7f3ca990466d?auto=format&fit=crop&q=80&w=800',
-        images: ['https://images.unsplash.com/photo-1603584173870-7f3ca990466d?auto=format&fit=crop&q=80&w=800', 'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=80&w=800'],
+        image: 'https://images.unsplash.com/photo-1603584173870-7f3ca990466d?auto=format&fit=crop&q=75&w=600',
+        images: ['https://images.unsplash.com/photo-1603584173870-7f3ca990466d?auto=format&fit=crop&q=75&w=600', 'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=75&w=600'],
         colors: ['#000000', '#566573', '#D2B48C'],
         createdAt: Timestamp.now()
       },
@@ -574,8 +576,8 @@ function AppContent() {
         name: 'تغطية عجلة القيادة',
         description: 'خياطة يدوية احترافية لعجلة القيادة بجلد طبيعي أو ألكانتارا لملمس فخم وتحكم أفضل.',
         price: '300 ج',
-        image: 'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=800',
-        images: ['https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=800', 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&q=80&w=800'],
+        image: 'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=75&w=600',
+        images: ['https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=75&w=600', 'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&q=75&w=600'],
         colors: ['#000000', '#C0392B', '#8B4513'],
         createdAt: Timestamp.now()
       },
@@ -979,7 +981,7 @@ function HomePage({ onNavigate, onSelectProduct, products, loading, settings }: 
 
   const filteredProducts = selectedCategory 
     ? products.filter(p => p.category === selectedCategory)
-    : [];
+    : products;
 
   return (
     <motion.div 
@@ -1083,23 +1085,22 @@ function HomePage({ onNavigate, onSelectProduct, products, loading, settings }: 
         </div>
 
         <AnimatePresence mode="wait">
-          {selectedCategory && (
-            <motion.div 
-              key={selectedCategory}
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: 20 }}
-              transition={{ duration: 0.4, ease: [0.23, 1, 0.32, 1] }}
-              className="grid grid-cols-2 gap-4"
-            >
-              {filteredProducts.map(prod => (
-                <motion.div 
-                  layout
-                  key={prod.id} 
-                  className="bg-brand-dark border border-white/5 rounded-2xl overflow-hidden flex flex-col transition-all active:scale-[0.96] h-full shadow-lg hover:border-brand-red/20"
-                  onClick={() => onSelectProduct(prod)}
-                  whileTap={{ scale: 0.96 }}
-                >
+          <motion.div 
+            key={selectedCategory || 'all'}
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 20 }}
+            transition={{ duration: 0.4, ease: [0.23, 1, 0.32, 1] }}
+            className="grid grid-cols-2 gap-4"
+          >
+            {filteredProducts.map(prod => (
+              <motion.div 
+                layout
+                key={prod.id} 
+                className="bg-brand-dark border border-white/5 rounded-2xl overflow-hidden flex flex-col transition-all active:scale-[0.96] h-full shadow-lg hover:border-brand-red/20"
+                onClick={() => onSelectProduct(prod)}
+                whileTap={{ scale: 0.96 }}
+              >
                   <div className="aspect-[4/5] w-full relative">
                     <img 
                       src={prod.image} 
@@ -1128,7 +1129,6 @@ function HomePage({ onNavigate, onSelectProduct, products, loading, settings }: 
                 </motion.div>
               ))}
             </motion.div>
-          )}
         </AnimatePresence>
       </section>
     </motion.div>
@@ -1222,7 +1222,7 @@ function CartDrawer({ items, onClose, onRemove, settings }: { items: Product[], 
                 className="bg-brand-dark2 border border-white/5 p-3 rounded-xl flex gap-4 items-center"
               >
                 <div className="w-16 h-16 rounded-lg overflow-hidden flex-shrink-0">
-                  <img src={item.image} alt="" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+                  <img src={item.image} alt="" className="w-full h-full object-cover" referrerPolicy="no-referrer" loading="lazy" />
                 </div>
                 <div className="flex-1 min-w-0">
                   <h4 className="font-bold text-sm truncate">{item.name}</h4>
@@ -1524,7 +1524,7 @@ function BeforeAfterSlider() {
         {/* After State (New/Clean) */}
         <div className="absolute inset-0">
           <img 
-            src="https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=80&w=1200" 
+            src="https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=75&w=800" 
             alt="بعد التجديد" 
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
@@ -1541,7 +1541,7 @@ function BeforeAfterSlider() {
           style={{ clipPath: `inset(0 ${100 - sliderPos}% 0 0)` }}
         >
           <img 
-            src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=1200" 
+            src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=75&w=800" 
             alt="قبل التجديد" 
             className="w-full h-full object-cover grayscale brightness-75"
             referrerPolicy="no-referrer"
@@ -1929,7 +1929,7 @@ function AdminDashboard({ products, settings, onSeed }: { products: Product[], s
             {products.map(p => (
               <div key={p.id} className="bg-brand-dark border border-white/5 p-3 rounded-2xl flex items-center gap-4">
                 <div className="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
-                  <img src={p.image} className="w-full h-full object-cover" alt="" referrerPolicy="no-referrer" />
+                  <img src={p.image} className="w-full h-full object-cover" alt="" referrerPolicy="no-referrer" loading="lazy" />
                 </div>
                 <div className="flex-1 min-w-0">
                   <h4 className="font-bold text-sm truncate">{p.name}</h4>
