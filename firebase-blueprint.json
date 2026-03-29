@@ -1,0 +1,77 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "A product in the store",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The name of the product"
+        },
+        "price": {
+          "type": "string",
+          "description": "The price of the product"
+        },
+        "image": {
+          "type": "string",
+          "description": "The URL of the product image"
+        },
+        "description": {
+          "type": "string",
+          "description": "A description of the product"
+        },
+        "category": {
+          "type": "string",
+          "description": "The category of the product"
+        },
+        "badge": {
+          "type": "string",
+          "description": "A badge for the product"
+        },
+        "images": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Additional images"
+        },
+        "colors": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Available colors"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The date and time the product was added"
+        }
+      },
+      "required": ["name", "price", "image"]
+    },
+    "Settings": {
+      "title": "Settings",
+      "description": "Global site settings",
+      "type": "object",
+      "properties": {
+        "heroImage": { "type": "string" },
+        "logoText": { "type": "string" },
+        "logoSubtext": { "type": "string" },
+        "facebookUrl": { "type": "string" },
+        "whatsappNumber": { "type": "string" },
+        "instagramUrl": { "type": "string" },
+        "phoneNumber": { "type": "string" },
+        "location": { "type": "string" },
+        "locationUrl": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "products": {
+      "schema": "Product",
+      "description": "A collection of products"
+    },
+    "settings": {
+      "schema": "Settings",
+      "description": "Global site settings"
+    }
+  }
+}
